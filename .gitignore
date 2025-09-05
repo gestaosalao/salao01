@@ -1,0 +1,9 @@
+salao-gestao/node_modules/
+salao-backend/venv/
+.env
+__pycache__/
+*.pyc
+*.sqlite3
+*.db
+
+
